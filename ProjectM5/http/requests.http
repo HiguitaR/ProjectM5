@@ -1,0 +1,58 @@
+###
+
+POST http://localhost:8080/api/books
+Content-Type: application/json
+
+{
+  "title": "La Iliada",
+  "author": "Doña Chola",
+  "isbn" : 123,
+  "year" : "2000-03-20",
+  "gender" : "Terror"
+}
+
+###
+POST http://localhost:8080/api/books
+Content-Type: application/json
+
+{
+  "title": "Los tres cerditos",
+  "author": "El lobo",
+  "isbn" : 124,
+  "year" : "1955-10-01",
+  "gender" : "Suspenso"
+}
+
+###
+
+GET localhost:8080/api/books/2
+
+###
+GET localhost:8080/api/books/search?text=la
+
+###
+
+GET localhost:8080/api/books/search?text=lobo
+
+###
+
+PUT localhost:8080/api/books/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "La Iliada",
+  "author": "Doña Chola",
+  "isbn" : 123,
+  "year" : "2000-03-20",
+  "gender" : "Accion",
+  "status" : "AVAILABLE"
+}
+
+###
+
+PUT localhost:8080/api/books/2/borrow
+
+###
+
+DELETE localhost:8080/api/books/1/delete
